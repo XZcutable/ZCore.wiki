@@ -1,2 +1,2 @@
 Setting up ZCore:
-Assuming you have Eclipse or some other IDE setup, setting up ZCore is no more than downloading the source and dragging the folder in ZCore into your project (and fixing the package). From there, you can start creating creating you code. Here is some example code from my mod More Crops: http://adf.ly/1Ne9OZ
+Assuming you have Eclipse or some other IDE setup, setting up ZCore is no more than downloading the source and dragging the folders in ZCore into your project (and fixing the package). From there, you can start creating creating you code. Here is some example code from my mod More Crops: http://adf.ly/1Ne9OZ
